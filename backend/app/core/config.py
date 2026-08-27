@@ -130,3 +130,5 @@ settings = Settings()
 # Feature branch update: feat/pipeline-kanban-deals
 
 # Feature branch update: feat/ai-copilot-agents
+
+# Feature branch update: feat/workflow-automation-dag
