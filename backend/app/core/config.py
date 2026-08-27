@@ -136,3 +136,5 @@ settings = Settings()
 # Feature branch update: feat/customer-360-analytics
 
 # Feature: feat/lead-scoring
+
+# Feature: feat/deals-kanban
