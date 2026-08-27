@@ -138,3 +138,5 @@ settings = Settings()
 # Feature: feat/lead-scoring
 
 # Feature: feat/deals-kanban
+
+# Feature: feat/ai-copilot
