@@ -140,3 +140,5 @@ settings = Settings()
 # Feature: feat/deals-kanban
 
 # Feature: feat/ai-copilot
+
+# Feature: feat/workflow-engine
